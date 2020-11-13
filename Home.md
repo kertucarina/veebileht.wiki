@@ -16,5 +16,5 @@ Veebilehe koostajad on Emma Belinda Semilarski ja Kertu-Carina Kallaste.
 
 ### Tööjaotus
 * Iga nädal kohtume tiimiga päriselus või videokõne vahendusel ning arutame tähtsamad asjad läbi
-* Kahekesi koostame veebilehe põhja
+* Kahekesi koostame pealehe
 * Vahelehed jaotame ära ja teeme kumbki iseseisvalt
