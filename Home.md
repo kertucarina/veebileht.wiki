@@ -4,6 +4,8 @@ Meie veebileht tutvustab Eesti aastaaegade pealinnasid:
 * Sügispealinn Narva
 * Talvepealinn Otepää
 
+Veebilehelt leiab infot turismiobjektide, toitlustuse ja majutuse kohta ning põnevaid (ajaloolisi) fakte.
+
 <img src="https://i.ibb.co/ryfRZSs/aastaajad.png"
 alt="aastaajad"
 width="300"
